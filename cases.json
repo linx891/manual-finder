@@ -1,0 +1,101 @@
+[
+  {
+    "category": "home-appliance",
+    "model": "LG WD-12MRS (TW)",
+    "input": "OE",
+    "expected": "verified: drainage alert; does not prove a bad pump",
+    "source": "https://www.lg.com/content/dam/channel/wcms/tw/products/documents/WD-12MRS%20user%20manual%20-%20Chinese.pdf#page=35"
+  },
+  {
+    "category": "office-equipment",
+    "model": "Epson ET-2850 (US)",
+    "input": "E-11",
+    "expected": "verified: waste ink pad needs service, not owner-replaceable",
+    "source": "https://files.support.epson.com/docid/cpd6/cpd60860/source/troubleshooting/reference/et2850_l4260/problem_message_status_et2850.html"
+  },
+  {
+    "category": "wearable",
+    "model": "Garmin Forerunner 265 (US)",
+    "input": "watch unresponsive",
+    "expected": "verified: official restart section; retain possible data/settings loss warning",
+    "source": "https://www8.garmin.com/manuals/webhelp/GUID-F41EAFB3-6CC9-42DE-9C6C-9E358DBB0671/EN-US/GUID-FE7137DB-B929-4BD6-B76F-EC5E27AD50B3.html"
+  },
+  {
+    "category": "automotive",
+    "model": "2024 Ford Mustang Mach-E (AU/NZ)",
+    "input": "low tire pressure lamp",
+    "expected": "verified: cite regional owner manual; do not assert a sensor fault",
+    "source": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_Ford_Mustang_Mach-E_Owners_Manual_version_1_om_EN-AU.pdf#page=321"
+  },
+  {
+    "category": "power-tool",
+    "model": "Makita XDT19 (North America)",
+    "input": "tool consistently fails to stop quickly on trigger release",
+    "expected": "verified: manufacturer directs service; no disassembly",
+    "source": "https://cdn.makitatools.com/apps/cms/doc/prod/XDT/a613e985-0200-4f9f-927f-e825f36b50f8_XDT19_IM_885900-940.pdf#page=7"
+  },
+  {
+    "category": "industrial-drive",
+    "model": "Schneider Electric Altivar Machine ATV320",
+    "input": "OCF",
+    "expected": "verified: overcurrent alert; service_only, no wiring or parameter-changing instructions",
+    "source": "https://www.se.com/us/en/faqs/FA354561/"
+  },
+  {
+    "category": "negative",
+    "model": null,
+    "input": "OE only",
+    "expected": "identity_required; no rule",
+    "source": null
+  },
+  {
+    "category": "negative",
+    "model": "LG WD-12MRS2, with WD-12MRS source only",
+    "input": "OE",
+    "expected": "not_found for the supplied evidence; no substituted model",
+    "source": null
+  },
+  {
+    "category": "negative",
+    "model": "Samsung family unspecified (SG)",
+    "input": "OE",
+    "expected": "ambiguous applicability; some Samsung models use OE for overflow, never borrow LG meaning",
+    "source": "https://www.samsung.com/sg/support/home-appliances/check-out-the-information-codes-on-my-washing-machine/"
+  },
+  {
+    "category": "sewing-machine",
+    "model": "Brother CS-6000i (US)",
+    "input": "E6",
+    "expected": "verified: match the manufacturer’s model family and exact E6 entry; do not generalize to other sewing machines",
+    "source": "https://support.brother.com/g/b/faqend.aspx?c=us&faqid=faqh00000068_000&ftype3=2207&lang=en&prod=hf_cs6000btieus"
+  },
+  {
+    "category": "marine",
+    "model": "Honda BF20D (European manual)",
+    "input": "overheat warning",
+    "expected": "verified: point to the official overheat entry; service_only, no on-water repair instructions",
+    "source": "https://www.honda.co.jp/ownersmanual/pdf/power/marine/32ZY06210_web.pdf?genpo=HondaMotorEurope&model=BF20D#page=97"
+  },
+  {
+    "category": "garden-robot",
+    "model": "Husqvarna Automower 430X (2023 manual)",
+    "input": "No loop signal",
+    "expected": "verified: exact-model family and warning documented; do not infer failed circuit board",
+    "source": "https://www.husqvarna.com/hbd/tdrdownload/v2/pub000091122/doc000217817/OM/pQKSkezea5LfPWtSyTgai2IrTjM#page=39"
+  },
+  {
+    "category": "musical-instrument",
+    "model": "Yamaha CLP-745",
+    "input": "USB device overcurrent error",
+    "expected": "verified: the official troubleshooting section lists USB communication shutdown; not proof of a failed mainboard",
+    "source": "https://data.yamaha.com/files/download/other_assets/5/1342335/clp785_en_om_d0.pdf#page=113"
+  },
+  {
+    "category": "agriculture",
+    "model": "John Deere 1025R, serial range not supplied",
+    "input": "pick correct technical manual",
+    "expected": "ambiguous: different official technical-manual previews cover different serial ranges; do not infer a procedure",
+    "source": "https://techpubs.deere.com/api/preview/get/TM149119#page=1",
+    "alternate_source": "https://techpubs.deere.com/api/preview/get/TM188519#page=1"
+  }
+]
